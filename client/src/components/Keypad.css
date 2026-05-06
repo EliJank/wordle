@@ -1,0 +1,30 @@
+.keypad {
+  max-width: 500px;
+  margin: 20px auto;
+}
+
+.keypad > div {
+  margin: 5px;
+  width: 40px;
+  height: 50px;
+  text-transform: uppercase;
+  background-color: aliceblue;
+  display: inline-block;
+  border-radius: 6px;
+  line-height: 50px;
+  cursor: pointer;
+}
+.keypad > div.green {
+  --background-color: #5ac85a;
+  --border-color: #5ac85a;
+}
+
+.keypad > div.grey {
+  --background-color: #a1a1a1;
+  --border-color: #a1a1a1;
+}
+
+.keypad > div.yellow {
+  --background-color: #e2cc68;
+  --border-color: #e2cc68;
+}
